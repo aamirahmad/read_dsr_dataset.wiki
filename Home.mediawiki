@@ -1,0 +1,7 @@
+Welcome to the read_dsr_dataset wiki!
+
+== Simple steps to use this package ==
+
+* Step1: Make sure you have downloaded all the relevant files and archives of the DSR dataset from http://datasets.isr.ist.utl.pt/lrmdataset/PersonTrackingDataset/  Make sure you have the ROSbags folder which contains two subfolders: Dataset1 and Dataset2, each of which has a bunch of rosbags which are basically the datasets. Other folders contain ground truth (GT) data files and GT rosbags. For read_dsr_dataset package you do not need the GT files. But obviously, you will need it for the package evaluate_dsr_dataset in case you want to compare your algorithms with the ground truth.
+
+* Step 2: 
