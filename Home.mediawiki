@@ -12,11 +12,10 @@ Welcome to the read_dsr_dataset wiki!
 
 * Step 3: Of course, download the read_dsr_package in your catkin workspace and build it. Make sure you have opencv and boost libraries installed. Compilation should be smooth there onwards. 
 
-* Step 4. Execute the following command in a separate terminal screen: 'rosrun read_dsr_dataset read_dsr_dataset' and make sure the ros namespaces of this and the previous screens are the same, ideally '/'
+* Step 4: Execute the following command in a separate terminal screen: 'rosrun read_dsr_dataset read_dsr_dataset' and make sure the ros namespaces of this and the previous screens are the same, ideally '/'
 
-* Step 5. You should be able to see i) odometry reception acknowledgement in the terminal screen; and ii) rgb and depth images in separate gtk windows. 
+* Step 5: You should be able to see i) odometry reception acknowledgement in the terminal screen; and ii) rgb and depth images in separate gtk windows. 
 
-* Step 6. In order to implement your own perception related algorithm, please use the three callback functions selfOdometryCallback, rgbImageCallback and depthImageCallBack in src/read_dsr_dataset.cpp. You can also extend and add a new callback to read the laser scans from the rosbags.
+* Step 6: In order to implement your own perception related algorithm, please use the three callback functions selfOdometryCallback, rgbImageCallback and depthImageCallBack in src/read_dsr_dataset.cpp. You can also extend and add a new callback to read the laser scans from the rosbags.
 
-* Step 7. To see how your algorithms have performed, you can use the package evaluate_dsr_dataset from here:
-https://github.com/aamirahmad/evaluate_dsr_dataset
+* Step 7: To see how your algorithms have performed, you can use the package evaluate_dsr_dataset from here: https://github.com/aamirahmad/evaluate_dsr_dataset
